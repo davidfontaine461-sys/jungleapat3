@@ -77,6 +77,12 @@
     "duration": "1 à 2 heures"
   },
 
+  "googleRating": {
+    "_comment": "Note affichee dans le badge du hero UNIQUEMENT (jamais dans le JSON-LD : aggregateRating auto-declare interdit par Google). A mettre a jour a la main depuis la fiche Google. Releve donne par Nathan le 18/12/2026.",
+    "value": "4,9",
+    "count": "250"
+  },
+
   "social": {
     "instagram": "https://www.instagram.com/jungle_a_pat/",
     "facebook": "https://www.facebook.com/p/Jungle-%C3%A0-pat-61579385826846/",
