@@ -49,17 +49,17 @@
     <div class="container hero-inner">
       <div class="hero-left">
 
-      <!-- ═══ POST-IT TEMPORAIRE — Fermeture du 11/11/2026 ═══
-           Retiré automatiquement après le 11/11/2026 (heure de La Réunion)
+      <!-- ═══ POST-IT TEMPORAIRE — Fermeture de Noël, 20 → 27/12/2026 (ouvert le 24) ═══
+           Retiré automatiquement après le 27/12/2026 (heure de La Réunion)
            par le script ci-dessous. À supprimer du source ensuite. -->
-      <p class="hero-postit" id="postit-11-novembre" data-postit-end="2026-11-11" role="note">
-        <span class="hero-postit-title">Fermeture exceptionnelle</span>
-        <span class="hero-postit-text">Fermé le mercredi 11 novembre</span>
-        <span class="hero-postit-sub">On vous retrouve dès le jeudi 12, à 9h 🌿</span>
+      <p class="hero-postit" id="postit-noel-2026" data-postit-end="2026-12-27" role="note">
+        <span class="hero-postit-title">Fermeture de Noël</span>
+        <span class="hero-postit-text">Fermé du 20 au 27 décembre</span>
+        <span class="hero-postit-sub">Sauf le jeudi 24 : ouvert de 9h à 14h 🎄<br>Réouverture le mercredi 30 décembre 🌿</span>
       </p>
       <script>
         (function () {
-          var el = document.getElementById('postit-11-novembre');
+          var el = document.getElementById('postit-noel-2026');
           var end = el && el.getAttribute('data-postit-end');
           if (!end) return;
           var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Indian/Reunion' }).format(new Date());
